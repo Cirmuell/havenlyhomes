@@ -39,7 +39,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="col-span-2 lg:col-span-1">
             <Link to="/" className="font-serif text-2xl font-medium text-foreground">
-              Maison
+              Havenly Homes
             </Link>
             <p className="text-muted-foreground text-sm mt-3 max-w-xs">
               Curated apartments for those who appreciate thoughtful design and modern living.

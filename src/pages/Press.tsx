@@ -49,7 +49,7 @@ const Press = () => {
               Press & Media
             </h1>
             <p className="text-lg text-muted-foreground">
-              Read about Maison in the news and access our media resources.
+              Read about Havenly Homes in the news and access our media resources.
             </p>
           </motion.div>
 

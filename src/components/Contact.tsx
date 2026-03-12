@@ -48,11 +48,11 @@ const Contact = () => {
               className="space-y-4"
             >
               <a 
-                href="mailto:hello@maison.com" 
+                href="mailto:hello@havenlyhomes.com" 
                 className="flex items-center gap-3 text-primary-foreground/80 hover:text-primary-foreground transition-colors"
               >
                 <Mail size={18} />
-                <span>hello@maison.com</span>
+                <span>hello@havenlyhomes.com</span>
               </a>
               <a 
                 href="tel:+1234567890" 

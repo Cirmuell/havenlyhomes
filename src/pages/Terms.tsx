@@ -34,7 +34,7 @@ const Terms = () => {
                   1. Acceptance of Terms
                 </h2>
                 <p>
-                  By accessing and using the Maison platform, you agree to be bound by
+                  By accessing and using the Havenly Homes platform, you agree to be bound by
                   these Terms of Service and all applicable laws and regulations. If you
                   do not agree with any part of these terms, you may not use our services.
                 </p>
@@ -45,7 +45,7 @@ const Terms = () => {
                   2. Use of Service
                 </h2>
                 <p>
-                  Maison provides a platform connecting prospective tenants with apartment
+                  Havenly Homes provides a platform connecting prospective tenants with apartment
                   listings. You agree to use the service only for lawful purposes and in
                   accordance with these terms. You are responsible for maintaining the
                   confidentiality of your account information.

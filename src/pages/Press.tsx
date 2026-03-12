@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 const pressArticles = [
   {
     publication: "The New York Times",
-    title: "Maison Is Redefining Apartment Hunting for the Design-Conscious",
+    title: "Havenly Homes Is Redefining Apartment Hunting for the Design-Conscious",
     date: "December 2025",
     url: "#",
   },

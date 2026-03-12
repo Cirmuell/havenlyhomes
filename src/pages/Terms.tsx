@@ -90,7 +90,7 @@ const Terms = () => {
                 </h2>
                 <p>
                   If you have any questions about these Terms of Service, please contact
-                  us at legal@maison.com.
+                  us at legal@havenlyhomes.com.
                 </p>
               </section>
             </div>

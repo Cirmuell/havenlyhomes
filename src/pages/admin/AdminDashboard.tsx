@@ -164,7 +164,7 @@ const AdminDashboard = () => {
       <main className="flex-1 overflow-auto">
         {/* Mobile Header */}
         <header className="lg:hidden flex items-center justify-between p-4 border-b border-border bg-card">
-          <h1 className="font-serif text-lg font-medium">Maison Admin</h1>
+          <h1 className="font-serif text-lg font-medium">Havenly Homes Admin</h1>
           <div className="flex gap-2">
             <Button variant="ghost" size="icon" onClick={() => navigate("/")}>
               <Home size={20} />

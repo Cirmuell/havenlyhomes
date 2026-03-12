@@ -11,6 +11,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { supabase } from "@/integrations/supabase/client";
+import logo from "@/assets/logo.png";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -73,11 +74,8 @@ const Header = () => {
       <nav className="container mx-auto px-4 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link
-            to="/"
-            className="font-serif text-xl lg:text-2xl font-medium text-foreground"
-          >
-            Maison
+          <Link to="/" className="flex items-center">
+            <img src={logo} alt="Havenly Homes" className="h-8 lg:h-10 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}

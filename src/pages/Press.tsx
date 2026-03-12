@@ -109,10 +109,10 @@ const Press = () => {
                   For press inquiries, please reach out to our communications team.
                 </p>
                 <a
-                  href="mailto:press@maison.com"
+                  href="mailto:press@havenlyhomes.com"
                   className="text-accent hover:underline"
                 >
-                  press@maison.com
+                  press@havenlyhomes.com
                 </a>
               </div>
 

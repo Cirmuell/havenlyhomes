@@ -79,7 +79,7 @@ const Privacy = () => {
               </h2>
               <p>
                 If you have questions about this Privacy Policy, please contact us at
-                privacy@maison.com.
+                privacy@havenlyhomes.com.
               </p>
             </section>
           </motion.div>

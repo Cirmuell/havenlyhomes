@@ -20,7 +20,7 @@ const pressArticles = [
   },
   {
     publication: "Forbes",
-    title: "30 Under 30: The Founders Behind Maison's Rapid Growth",
+    title: "30 Under 30: The Founders Behind Havenly Homes' Rapid Growth",
     date: "October 2025",
     url: "#",
   },

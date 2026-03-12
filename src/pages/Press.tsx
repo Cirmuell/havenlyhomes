@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 const pressArticles = [
   {
     publication: "The New York Times",
-    title: "Maison Is Redefining Apartment Hunting for the Design-Conscious",
+    title: "Havenly Homes Is Redefining Apartment Hunting for the Design-Conscious",
     date: "December 2025",
     url: "#",
   },
@@ -20,7 +20,7 @@ const pressArticles = [
   },
   {
     publication: "Forbes",
-    title: "30 Under 30: The Founders Behind Maison's Rapid Growth",
+    title: "30 Under 30: The Founders Behind Havenly Homes' Rapid Growth",
     date: "October 2025",
     url: "#",
   },
@@ -49,7 +49,7 @@ const Press = () => {
               Press & Media
             </h1>
             <p className="text-lg text-muted-foreground">
-              Read about Maison in the news and access our media resources.
+              Read about Havenly Homes in the news and access our media resources.
             </p>
           </motion.div>
 
@@ -109,10 +109,10 @@ const Press = () => {
                   For press inquiries, please reach out to our communications team.
                 </p>
                 <a
-                  href="mailto:press@maison.com"
+                  href="mailto:press@havenlyhomes.com"
                   className="text-accent hover:underline"
                 >
-                  press@maison.com
+                  press@havenlyhomes.com
                 </a>
               </div>
 

@@ -69,7 +69,7 @@ const FAQ = () => {
               Frequently Asked Questions
             </h1>
             <p className="text-muted-foreground">
-              Find answers to common questions about renting with Maison.
+              Find answers to common questions about renting with Havenly Homes.
             </p>
           </motion.div>
 

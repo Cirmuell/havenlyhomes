@@ -143,7 +143,7 @@ const Auth = () => {
 
         toast({
           title: "Account created!",
-          description: "Welcome to Maison. You can now explore and save apartments.",
+          description: "Welcome to Havenly Homes. You can now explore and save apartments.",
         });
       }
     } catch (error) {

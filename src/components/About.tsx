@@ -56,7 +56,7 @@ const About = ({ aboutImage }: AboutProps) => {
               transition={{ duration: 0.6 }}
               className="text-sm font-medium tracking-wider uppercase text-accent mb-4"
             >
-              Why Maison
+              Why Havenly Homes
             </motion.p>
 
             <motion.h2

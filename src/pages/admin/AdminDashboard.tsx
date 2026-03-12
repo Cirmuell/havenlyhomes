@@ -94,7 +94,7 @@ const AdminDashboard = () => {
       {/* Sidebar */}
       <aside className="hidden lg:flex w-64 flex-col bg-card border-r border-border">
         <div className="p-6 border-b border-border">
-          <h1 className="font-serif text-xl font-medium text-foreground">Maison Admin</h1>
+          <h1 className="font-serif text-xl font-medium text-foreground">Havenly Homes Admin</h1>
           <p className="text-xs text-muted-foreground mt-1">Property Management</p>
         </div>
 
